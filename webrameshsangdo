@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <title>Student Form</title>
+</head>
+<body> 
+      
+ <h2>Student information Form</h2>
+
+ <form>
+   <label>Enter Name:</label>
+   <input type="text'
+name="name"><br><br>
+
+   <label>Enter Roll no:<?label>
+   <input type="text"
+name="rollno"><br><br>
+
+   <label>Enter Department:</label>
+   <input type="text"
+name="department"><br><br>
+
+   <input type="submit"
+value="Submit">
+  </form>
+
+</body>
+</html>
